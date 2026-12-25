@@ -1,16 +1,24 @@
-# React + Vite
+# Alap
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Alap is a language practice platform that matches compatible learners worldwide for live voice calls to practice speaking and build vocabulary.
 
-Currently, two official plugins are available:
+During each call, AI transcribes the conversation for real-time guidance and generates a post-session report highlighting improvements and weak points. Individuals can sign up directly, while schools, universities, and companies can subscribe to manage groups and track learner growth.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Core Concept
 
-## React Compiler
+- **Partner Matching:** Pair compatible language learners globally for live voice sessions.
+- **Speaking & Vocabulary Practice:** Focus on real conversation while tracking vocabulary and weak points over time.
+- **AI Guidance & Reports:** Live call transcription for real-time support, followed by post-session progress reports.
+- **Individual & Organization Access:** Direct sign-up for individual learners, plus group management and progress tracking for schools, universities, and companies.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+```bash
+# Install dependencies
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Start the development server
+npm run dev
+
+# Build for production
+npm run build
